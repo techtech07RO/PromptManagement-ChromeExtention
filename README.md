@@ -1,0 +1,2 @@
+# PromptManagement-ChromeExtention
+プロンプト管理を行うChromeの拡張機能
